@@ -1,6 +1,6 @@
 import { mdsvex, escapeSvelte } from 'mdsvex'
 import relativeImages from 'mdsvex-relative-images'
-import adapter from '@sveltejs/adapter-static'
+import adapter from '@sveltejs/adapter-node'
 // import imgLinks from '@pondorasti/remark-img-links'
 import { createHighlighter } from 'shiki'
 
