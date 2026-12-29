@@ -35,7 +35,7 @@
 		"eslint-config-prettier": "^10.1.9",
 		"eslint-plugin-svelte": "^3.24.1",
 		"gh-pages": "^6.3.0",
-		"globals": "^17.14.0",
+		"globals": "^17.15.0",
 		"jsdom": "^31.0.1",
 		"mdsvex": "^1.1.0",
 		"mdsvex-relative-images": "^2.0.0",
